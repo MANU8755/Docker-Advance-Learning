@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^4.19.2",
-    "mongoose": "^8.4.4"
+    "express": "^4.22.1",
+    "mongoose": "^8.20.3"
   }
 }
